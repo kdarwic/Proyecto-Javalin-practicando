@@ -1,0 +1,11 @@
+*{
+    box-sizing: border-box;
+    max-width: 100%;
+    margin: auto;
+
+}
+
+.table{
+    border: solid 1 px black;
+    
+}
